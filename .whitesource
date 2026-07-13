@@ -1,0 +1,12 @@
+{
+  "scanSettings": {
+    "configMode": "AUTO",
+    "configExternalURL": "https://raw.githubusercontent.com/mend-nick/nuget-msb4242-configtest/main/whitesource.config",
+    "baseBranches": []
+  },
+  "checkRunSettings": {
+    "vulnerableCheckRunConclusionLevel": "failure",
+    "displayMode": "diff"
+  },
+  "dotnet": ">=10 <11"
+}
